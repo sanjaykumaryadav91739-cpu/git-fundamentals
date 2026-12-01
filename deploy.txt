@@ -18,3 +18,6 @@ if(mp[s[i]]==1){
 return -1;
 return 0;
 }
+
+
+//Rain traping water problem on leet code
