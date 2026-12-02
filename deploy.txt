@@ -24,3 +24,4 @@ return 0;
 SoftWare Enginerring with ai 
 1.c++ with dsa 
 WAP to print any pattren
+3.What is software development cycle?
